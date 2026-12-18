@@ -13,3 +13,4 @@ $pdo = Database::creer();
 $nb = (int) $pdo->query('SELECT COUNT(*) FROM reservations')->fetchColumn();
 echo "Base créée : " . Database::cheminParDefaut() . "\n";
 echo "Réservations de démonstration : $nb\n";
+

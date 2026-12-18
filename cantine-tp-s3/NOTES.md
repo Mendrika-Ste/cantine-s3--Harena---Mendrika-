@@ -4,11 +4,10 @@
 
 | | Nom et prénom | Numéro d'étudiant | Identifiant GitHub ou GitLab |
 |---|---|---|---|
-| Étudiant A | | ETU | |
-| Étudiant B | | ETU | |
+| Étudiant A |ANDRIALALAINA Mendrika Stephanie| ETU4731 |Mendrika-Ste|
+| Étudiant B |RANDRIANIAINA Harena Sarobidy| ETU4699 |Mosa-Be|
 
-Adresse du dépôt public : 
-
+Adresse du dépôt public : https://github.com/Mendrika-Ste/cantine-s3--Harena---Mendrika-
 ---
 
 ## Aide-mémoire
