@@ -180,7 +180,16 @@ Flight::route('POST /reserver', function () {
     );
 });
 
-// La route POST /annuler/@id sera intégrée avec le fichier Annulation.php
-// lorsque A aura terminé la règle R8.
+
+// T6 : annulation avec remboursement (R8).
+Flight::route('POST /annuler/@id', function (string $id) {
+    $dateJour = trim((string) (Flight::request()->data->getData()['date_jour'] ?? '2026-03-02'));
+    [$type, $message] = Annulation::annuler(Database::connexion(), $id, $dateJour);
+
+    afficherAccueil($message, $type, [], $dateJour);
+});
+
+Flight::start();
+
 
 Flight::start();
