@@ -15,7 +15,7 @@ Une ligne par demande.
 |---|---|---|---|---|---|---|
 | 1 |2026-12-18 15:02|ChatGPT|fichier de projet zip + Aide moi a creer une route `POST /reserver` qui lit les champs du formulaire ! |Garedee.Le code propose suit les demandes|Essaie dans le navigateur (message apparait et aucun 404)|4e13b88|
 | 2 |2026-12-18 15:51|ChatGPT|Et si cette fois il y a des regles:R1 et R2 (copie coller des 2 regles) |Garedee.Le code propose suit les demandes|Essaie d'erreur dans le navigateur (message d'erreur apparait en cas de non suivi des regles)|49d695e|
-| 3 |2026-12-18 16:25|ChatGPT|Et si cette fois on ajoute les regles : Annuler et R8 remboursser + copie coller de la demande dans enonce.md|Garedee avec un peu de modification Le code propose suit les demandes|Clic bouton Annule(message d'erreur la réservation n° 5 a déjà commencé)| |
+| 3 |2026-12-18 16:25|ChatGPT|Et si cette fois on ajoute les regles : Annuler et R8 remboursser + copie coller de la demande dans enonce.md|Garedee avec un peu de modification Le code propose suit les demandes|Clic bouton Annule(message d'erreur la réservation n° 5 a déjà commencé)|532fd32|
 
 ## Bilan personnel
 

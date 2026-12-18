@@ -17,7 +17,7 @@ Une ligne par tâche (ou par correction importante).
 |2026-12-18 13:51 |Depot public,premier commit "Depart" |f846008|Redemarrage dans github|Harena a recu et on a relu ensemble |
 |2026-12-18 15:01 |T1 : route POST /reserver, enregistrement avec montant 0, message de succès ou d'erreur|4e13b88|Message de succes|Harena a recu et on a relu ensemble|
 |2026-12-18 15:51 |T2 : R1 (nom, couverts, menu) et R2 (dates, durée)|49d695e|Message d'erreur via Navigateur|Harena a recu et on a relu ensemble|
-|2026-12-18 16:25 |T6 : route POST /annuler/@id et R8 (trois paliers, statut, refus)| |Message d'erreur via Navigateur|Harena a recu et on a relu ensemble|
+|2026-12-18 16:25 |T6 : route POST /annuler/@id et R8 (trois paliers, statut, refus)|532fd32|Message d'erreur via Navigateur|Harena a recu et on a relu ensemble|
 
 
 ## Difficultés rencontrées
