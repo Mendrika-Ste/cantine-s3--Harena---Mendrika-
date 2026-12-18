@@ -12,8 +12,8 @@ Une ligne par tâche (ou par correction importante).
 
 | Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée (qui a relu, remarque) |
 |---|---|---|---|---|
-|2026-12-18 14:36|T3 : création de ReglesReservation.php et développement initial de R3 et R4|En attente|Aucun pour le moment|En attente de relecture par A|
-|2026-12-18 15:00|T3 : implémentation de R3 (délai minimum) et R4 (disponibilité maximale de 120 couverts)|En attente|Tests R3 et R4 vérifiés séparément|En attente|
+|2026-12-18 14:36|T3 : création de ReglesReservation.php et développement initial de R3 et R4|ac9a9b0|Aucun pour le moment|En attente de relecture par A|
+|2026-12-18 15:00|T3 : implémentation de R3 (délai minimum) et R4 (disponibilité maximale de 120 couverts)|ac9a9b0|Tests R3 et R4 vérifiés séparément|En attente|
 
 ## Difficultés rencontrées
 

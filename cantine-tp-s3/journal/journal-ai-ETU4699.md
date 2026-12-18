@@ -13,9 +13,9 @@ Une ligne par demande.
 
 | N° | Date | Outil | Demande (résumé) | Réponse : gardée, modifiée ou rejetée (pourquoi) | Vérification faite | Hash du commit |
 |---|---|---|---|---|---|---|
-| 1 | 2026-12-18 14:39| ChatGPT | Examiner le projet et développer les règles R3 et R4 dans un fichier séparé. | Proposition de code à vérifier et adapter au projet. | Tests à effectuer sur les jeux d'essai N1-15 à N1-24. | En attente |
-| 2 |2026-12-18 15:04|ChatGPT|Aide à créer ReglesReservation.php pour les règles R3 et R4|Gardée après vérification|Test R3 : délai respecté ou refusé. Test R4 : dépassement de 120 couverts refusé.|En attente|
-|3|2026-12-18 15:06|ChatGPT|Aide à créer CalculMontant.php|Gardée après intégration|En attente|En attente|
+| 1 | 2026-12-18 14:39| ChatGPT | Examiner le projet et développer les règles R3 et R4 dans un fichier séparé. | Proposition de code à vérifier et adapter au projet. | Tests à effectuer sur les jeux d'essai N1-15 à N1-24. | ac9a9b0 |
+| 2 |2026-12-18 15:04|ChatGPT|Aide à créer ReglesReservation.php pour les règles R3 et R4|Gardée après vérification|Test R3 : délai respecté ou refusé. Test R4 : dépassement de 120 couverts refusé.|ac9a9b0|
+|3|2026-12-18 15:06|ChatGPT|Aide à créer CalculMontant.php|Gardée après intégration|En attente|ac9a9b0|
 
 ## Bilan personnel
 
